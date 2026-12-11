@@ -120,6 +120,7 @@ opened but never merged. **2026-11-19/21, merged:** `next` 16.3.1 → 16.4.6
 (PR #12, GHSA-7589-6fvf-x4pw ReDoS). `npm audit` reads 0. PR #7 was closed
 unmerged once its content shipped at newer versions through #11/#12. Nothing
 is deployed (see the post-mortem), so there was never a preview to check.
+
 **Done:**
 - [x] Repository structure and documentation
 - [x] Research completed on data sources, saturation, SEO, monetization (see `docs/`)
